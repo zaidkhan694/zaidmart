@@ -85,5 +85,4 @@ python manage.py runserver
 
 ## 👨‍💻 Author
 
-Your Name
 Mohd Zaid Khan. 
